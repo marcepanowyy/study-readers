@@ -15,6 +15,8 @@ Example: `/fr/pl/le-fantome-de-lopera/`
 | Path | Book | Pair |
 |---|---|---|
 | `/fr/pl/le-fantome-de-lopera/` | *Le Fantôme de l'Opéra* by Gaston Leroux | French → Polish |
+| `/fr/pl/l-avare/` | *L'Avare* by Molière | French → Polish |
+| `/es/pl/el-principito/` | *El Principito* by Antoine de Saint-Exupéry | Spanish → Polish |
 
 ## Local preview
 
