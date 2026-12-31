@@ -16,6 +16,7 @@ Example: `/fr/pl/le-fantome-de-lopera/`
 |---|---|---|
 | `/fr/pl/le-fantome-de-lopera/` | *Le Fantôme de l'Opéra* by Gaston Leroux | French → Polish |
 | `/fr/pl/l-avare/` | *L'Avare* by Molière | French → Polish |
+| `/fr/pl/les-aventures-de-pinocchio/` | *Les aventures de Pinocchio* by Carlo Collodi | French → Polish |
 | `/es/pl/el-principito/` | *El Principito* by Antoine de Saint-Exupéry | Spanish → Polish |
 | `/it/pl/le-avventure-di-pinocchio/` | *Le avventure di Pinocchio* by Carlo Collodi | Italian → Polish |
 
